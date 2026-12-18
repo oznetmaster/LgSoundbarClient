@@ -288,16 +288,19 @@ public sealed class SoundbarDeviceInfo
 		ModelType = modelType;
 		}
 	/// <summary>The advertised model name, if available.</summary>
+	/// <value>The advertised model name, if available.</value>
 	public string? Model
 		{
 		get;
 		}
 	/// <summary>The advertised model number, if available.</summary>
+	/// <value>The advertised model number, if available.</value>
 	public int? ModelNumber
 		{
 		get;
 		}
 	/// <summary>The advertised model type, if available.</summary>
+	/// <value>The advertised model type, if available.</value>
 	public int? ModelType
 		{
 		get;
@@ -313,11 +316,13 @@ public sealed class SoundbarInputs
 		Available = Array.AsReadOnly (available);
 		}
 	/// <summary>The currently selected input code.</summary>
+	/// <value>The currently selected input code.</value>
 	public int Current
 		{
 		get;
 		}
 	/// <summary>The input codes reported by the soundbar.</summary>
+	/// <value>The input codes reported by the soundbar.</value>
 	public System.Collections.Generic.IReadOnlyList<int> Available
 		{
 		get;
@@ -334,11 +339,13 @@ public sealed class SoundbarInputNotConfirmedException : IOException
 		Current = current;
 		}
 	/// <summary>The requested input code.</summary>
+	/// <value>The requested input code.</value>
 	public int Requested
 		{
 		get;
 		}
 	/// <summary>The currently selected input code.</summary>
+	/// <value>The currently selected input code.</value>
 	public int Current
 		{
 		get;
@@ -357,21 +364,25 @@ public sealed class SoundbarState
 		}
 
 	/// <summary>The current device volume.</summary>
+	/// <value>The current device volume.</value>
 	public int Volume
 		{
 		get;
 		}
 	/// <summary>The maximum device volume.</summary>
+	/// <value>The maximum device volume.</value>
 	public int Maximum
 		{
 		get;
 		}
 	/// <summary>Whether the soundbar is muted.</summary>
+	/// <value>Whether the soundbar is muted.</value>
 	public bool Muted
 		{
 		get;
 		}
 	/// <summary>The active input code, if available.</summary>
+	/// <value>The active input code, if available.</value>
 	public int? Input
 		{
 		get;

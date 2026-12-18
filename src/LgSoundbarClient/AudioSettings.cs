@@ -215,16 +215,19 @@ public sealed class SoundbarAudioSettings
 		AudioDelayMilliseconds = delay;
 		}
 	/// <summary>Channels and their supported adjustment ranges.</summary>
+	/// <value>Channels and their supported adjustment ranges.</value>
 	public IReadOnlyDictionary<string, SoundbarChannelLevel> Channels
 		{
 		get;
 		}
 	/// <summary>Boolean audio options supported by the device.</summary>
+	/// <value>Boolean audio options supported by the device.</value>
 	public IReadOnlyDictionary<SoundbarAudioOption, bool> Options
 		{
 		get;
 		}
 	/// <summary>Audio delay in milliseconds, if advertised.</summary>
+	/// <value>Audio delay in milliseconds, if advertised.</value>
 	public int? AudioDelayMilliseconds
 		{
 		get;
@@ -241,16 +244,19 @@ public sealed class SoundbarChannelLevel
 		Maximum = maximum;
 		}
 	/// <summary>The current signed channel level.</summary>
+	/// <value>The current signed channel level.</value>
 	public int Level
 		{
 		get;
 		}
 	/// <summary>The minimum supported channel level.</summary>
+	/// <value>The minimum supported channel level.</value>
 	public int Minimum
 		{
 		get;
 		}
 	/// <summary>The maximum supported channel level.</summary>
+	/// <value>The maximum supported channel level.</value>
 	public int Maximum
 		{
 		get;
@@ -268,21 +274,25 @@ public sealed class SoundbarEqualizer
 		Treble = treble;
 		}
 	/// <summary>The current preset, if advertised.</summary>
+	/// <value>The current preset, if advertised.</value>
 	public int? Preset
 		{
 		get;
 		}
 	/// <summary>Preset codes advertised by the device.</summary>
+	/// <value>Preset codes advertised by the device.</value>
 	public IReadOnlyList<int> AvailablePresets
 		{
 		get;
 		}
 	/// <summary>The bass level, if advertised.</summary>
+	/// <value>The bass level, if advertised.</value>
 	public int? Bass
 		{
 		get;
 		}
 	/// <summary>The treble level, if advertised.</summary>
+	/// <value>The treble level, if advertised.</value>
 	public int? Treble
 		{
 		get;
