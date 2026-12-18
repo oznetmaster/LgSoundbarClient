@@ -1,0 +1,33 @@
+<!-- Copyright © 2026 Neil Colvin.
+     Licensed under the MIT License. See LICENSE file in the project root for full license information. -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net10.0;net472</TargetFrameworks>
+    <AssemblyName>LgSoundbar.Client</AssemblyName>
+    <RootNamespace>LgSoundbar.Client</RootNamespace>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <Description>Independent local network control library for compatible LG soundbars.</Description>
+    <PackageId>LgSoundbarClient</PackageId>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/oznetmaster/LgSoundbarClient</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/oznetmaster/LgSoundbarClient</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>lg;soundbar;audio;network-control</PackageTags>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageReleaseNotes>https://github.com/oznetmaster/LgSoundbarClient/releases/tag/v$(Version)</PackageReleaseNotes>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <WarningsAsErrors>$(WarningsAsErrors);CS1570;CS1572;CS1573;CS1574;CS1584;CS1591;CS1658;CS1734;CS1710;CS1711;CS1712</WarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Text.Json" Version="10.0.16" />
+    <InternalsVisibleTo Include="LgSoundbarClient.Tests" />
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+    <None Include="../../LICENSE" Pack="true" PackagePath="/" />
+    <None Include="../../ATTRIBUTIONS.md" Pack="true" PackagePath="/" />
+    <None Include="../../THIRD-PARTY-NOTICES.txt" Pack="true" PackagePath="/" />
+    <None Include="../../licenses/*" Pack="true" PackagePath="licenses/" />
+  </ItemGroup>
+</Project>
